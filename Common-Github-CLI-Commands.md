@@ -13,3 +13,6 @@
 - Local repository is the copy of the repo in your machine.
 - Origin repository is the repo in the github site. This is different from your local repository. You push/pull to the origin in order to sync with it.
 - `origin/master` refers to the Origin repository `master` branch.
+
+## Reference:
+- [Github Git Cheatsheet](https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf)
