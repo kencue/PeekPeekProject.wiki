@@ -8,7 +8,7 @@
 | `git commit -a -m "commit message"` | Stages all files AND commits to local repo |
 | `git push` | Pushes all commits from local repo to origin repo |
 
-Notes:
+## Notes:
 - Staging files means the modified/added/deleted files are grouped together so they can be committed to the repository.
 - Local repository is the copy of the repo in your machine.
 - Origin repository is the repo in the github site. This is different from your local repository. You push/pull to the origin in order to sync with it.
